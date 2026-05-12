@@ -105,7 +105,7 @@
     "@swc/helpers": "0.5.15",
     "baseline-browser-mapping": "^2.9.19",
     "caniuse-lite": "^1.0.30001579",
-    "postcss": "8.4.31",
+    "postcss": "8.5.10",
     "styled-jsx": "5.1.6"
   },
   "peerDependencies": {
@@ -296,7 +296,7 @@
     "p-queue": "6.6.2",
     "path-browserify": "1.0.1",
     "path-to-regexp": "6.3.0",
-    "picomatch": "4.0.1",
+    "picomatch": "4.0.4",
     "postcss-flexbugs-fixes": "5.0.2",
     "postcss-modules-extract-imports": "3.0.0",
     "postcss-modules-local-by-default": "4.2.0",
